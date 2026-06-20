@@ -1,0 +1,163 @@
+/* Reset margins and full screen */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #e6f2ff;
+  min-height: 100vh;
+}
+
+/* Header styling */
+h1 {
+  background-color: #00796b;
+  color: white;
+  padding: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+/* Navbar full width clean */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eeeeee;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Links on left */
+.nav-links a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #4a148c;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Logout button small & right */
+.logout-btn {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  width: auto;
+}
+
+.logout-btn:hover {
+  background-color: #8e0000;
+}
+
+/* Main content wider and centered */
+.container {
+  width: 95%;
+  max-width: 1400px; /* Increase max width for bigger page */
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs clean */
+input {
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* All buttons small and neat */
+button {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: auto; /* Ensure buttons are not stretched */
+}
+
+button:hover {
+  background-color: #004d40;
+}
+
+/* Cards for products / cart items */
+.card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Cart empty message */
+.cart-empty {
+  color: #777;
+  font-style: italic;
+}
+
+/* Info / error message styling */
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .nav-links a {
+    margin-right: 10px;
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.cart-total {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #00796b;
+}
+
+.card {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card button {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #004d40;
+}
+
+.cart-empty {
+  font-style: italic;
+  color: #777;
+}
+
+
